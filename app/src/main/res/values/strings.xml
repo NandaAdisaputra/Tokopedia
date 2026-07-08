@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="aktivitas">Aktivitas</string>
+    <string name="chat">Chat</string>
+    <string name="promo">Promo</string>
+    <string name="beranda">Beranda</string>
+    <string name="cari">Cari....</string>
+    <string name="logo_gopay">logo gopay</string>
+    <string name="rp701">Rp701</string>
+    <string name="_0_coins">0 coins</string>
+    <string name="lainnya">Lainnya</string>
+    <string name="isi_saldo">Isi Saldo</string>
+    <string name="bayar">Bayar</string>
+    <string name="murah">MURAH!</string>
+    <string name="_30rb">-30rb</string>
+    <string name="_70">-70%</string>
+    <string name="go_send">go send</string>
+    <string name="_30mins">30MINS</string>
+    <string name="_35juta">35JUTA</string>
+    <string name="group_order">group order</string>
+    <string name="baru">Baru</string>
+    <string name="menu_lainnya">menu lainnya</string>
+    <string name="banner">banner</string>
+    <string name="promo_yang_wajib_dicek">Promo yang wajib dicek</string>
+    <string name="go_food">go food</string>
+    <string name="go_car">go car</string>
+    <string name="go_ride">go ride</string>
+    <string name="plus">plus</string>
+    <string name="tranfer">tranfer</string>
+    <string name="more">more</string>
+    <string name="_5rb">5RB!</string>
+    <string name="user">user</string>
+    <string name="banner_two">banner_two</string>
+    <string name="go_mart">go mart</string>
+    <string name="gopay_pinjam">gopay pinjam</string>
+</resources>

@@ -1,0 +1,467 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <ScrollView
+        android:id="@+id/scroll_view"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        android:scrollbars="none"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/bottom_nav"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="24dp">
+
+            <View
+                android:id="@+id/bg_header_green"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:background="@color/gojek_green"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintBottom_toBottomOf="@+id/space_header_bottom" />
+
+            <Space
+                android:id="@+id/space_header_bottom"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/iv_main_banner" />
+
+            <EditText
+                android:id="@+id/et_search"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                android:autofillHints="@string/cari"
+                android:background="@drawable/rectangle"
+                android:drawableStart="@android:drawable/ic_menu_search"
+                android:drawablePadding="10dp"
+                android:hint="@string/cari"
+                android:inputType="text"
+                android:maxLines="1"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:textColorHint="@color/gojek_grey"
+                android:textSize="14sp"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/iv_profile" />
+
+            <ImageView
+                android:id="@+id/iv_profile"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:layout_marginEnd="16dp"
+                android:contentDescription="@string/user"
+                android:src="@drawable/user"
+                app:layout_constraintTop_toTopOf="@+id/et_search"
+                app:layout_constraintBottom_toBottomOf="@+id/et_search"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <ImageView
+                android:id="@+id/iv_main_banner"
+                android:layout_width="0dp"
+                android:layout_height="140dp"
+                android:layout_marginTop="20dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/banner_two"
+                android:contentDescription="@string/banner_two"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="1.0"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/et_search" />
+
+            <View
+                android:id="@+id/bg_gopay_card"
+                android:layout_width="0dp"
+                android:layout_height="76dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginHorizontal="16dp"
+                android:background="@drawable/rectangle"
+                android:elevation="4dp"
+                app:layout_constraintTop_toBottomOf="@+id/iv_main_banner"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <!-- Icon Saldo Kiri -->
+            <ImageView
+                android:id="@+id/iv_gopay_logo"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:contentDescription="@string/logo_gopay"
+                android:layout_marginStart="12dp"
+                android:elevation="4dp"
+                android:src="@drawable/icon_features"
+                app:layout_constraintStart_toStartOf="@+id/bg_gopay_card"
+                app:layout_constraintTop_toTopOf="@+id/bg_gopay_card"
+                app:layout_constraintBottom_toBottomOf="@+id/bg_gopay_card" />
+
+            <!-- Teks Rp701 -->
+            <TextView
+                android:id="@+id/tv_gopay_balance"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:text="@string/rp701"
+                android:textColor="@color/black"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:elevation="4dp"
+                app:layout_constraintVertical_chainStyle="packed"
+                app:layout_constraintStart_toEndOf="@+id/iv_gopay_logo"
+                app:layout_constraintTop_toTopOf="@+id/iv_gopay_logo"
+                app:layout_constraintBottom_toTopOf="@+id/tv_gopay_coins" />
+
+            <!-- Teks 0 Coins -->
+            <TextView
+                android:id="@+id/tv_gopay_coins"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/_0_coins"
+                android:textSize="12sp"
+                android:elevation="4dp"
+                app:layout_constraintStart_toStartOf="@+id/tv_gopay_balance"
+                app:layout_constraintTop_toBottomOf="@+id/tv_gopay_balance"
+                app:layout_constraintBottom_toBottomOf="@+id/iv_gopay_logo" />
+
+            <!-- Menu Lainnya (Kanan) -->
+            <TextView
+                android:id="@+id/tv_gopay_more"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="12dp"
+                android:layout_marginBottom="12dp"
+                android:text="@string/lainnya"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:elevation="4dp"
+                app:layout_constraintEnd_toEndOf="@+id/bg_gopay_card"
+                app:layout_constraintBottom_toBottomOf="@+id/bg_gopay_card" />
+
+            <ImageView
+                android:id="@+id/iv_gopay_more"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:layout_marginBottom="4dp"
+                android:contentDescription="@string/more"
+                android:src="@drawable/more"
+                android:elevation="4dp"
+                app:layout_constraintBottom_toTopOf="@+id/tv_gopay_more"
+                app:layout_constraintStart_toStartOf="@+id/tv_gopay_more"
+                app:layout_constraintEnd_toEndOf="@+id/tv_gopay_more" />
+
+            <!-- Menu Topup (Tengah) -->
+            <TextView
+                android:id="@+id/tv_gopay_topup"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="20dp"
+                android:text="@string/isi_saldo"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:elevation="4dp"
+                app:layout_constraintEnd_toStartOf="@+id/tv_gopay_more"
+                app:layout_constraintBottom_toBottomOf="@+id/tv_gopay_more" />
+
+            <ImageView
+                android:id="@+id/iv_gopay_topup"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:contentDescription="@string/tranfer"
+                android:layout_marginBottom="4dp"
+                android:src="@drawable/transfer"
+                android:elevation="4dp"
+                app:layout_constraintBottom_toTopOf="@+id/tv_gopay_topup"
+                app:layout_constraintStart_toStartOf="@+id/tv_gopay_topup"
+                app:layout_constraintEnd_toEndOf="@+id/tv_gopay_topup" />
+
+            <!-- Menu Bayar (Kiri) -->
+            <TextView
+                android:id="@+id/tv_gopay_bayar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="20dp"
+                android:text="@string/bayar"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:elevation="4dp"
+                app:layout_constraintEnd_toStartOf="@+id/tv_gopay_topup"
+                app:layout_constraintBottom_toBottomOf="@+id/tv_gopay_topup" />
+
+            <ImageView
+                android:id="@+id/iv_gopay_bayar"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:contentDescription="@string/plus"
+                android:layout_marginBottom="4dp"
+                android:src="@drawable/plus"
+                android:elevation="4dp"
+                app:layout_constraintBottom_toTopOf="@+id/tv_gopay_bayar"
+                app:layout_constraintStart_toStartOf="@+id/tv_gopay_bayar"
+                app:layout_constraintEnd_toEndOf="@+id/tv_gopay_bayar" />
+
+            <!-- BARIS 1 (Menggunakan Horizontal Chain) -->
+
+            <!-- 1. GoRide -->
+            <ImageView
+                android:id="@+id/iv_goride"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:layout_marginTop="24dp"
+                android:contentDescription="@string/go_ride"
+                android:src="@drawable/go_ride"
+                app:layout_constraintHorizontal_chainStyle="spread"
+                app:layout_constraintTop_toBottomOf="@+id/bg_gopay_card"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/iv_gocar" />
+
+            <TextView
+                android:id="@+id/badge_goride"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@color/black"
+                android:paddingHorizontal="6dp"
+                android:paddingVertical="2dp"
+                android:text="@string/murah"
+                android:textColor="@color/white"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toTopOf="@+id/iv_goride"
+                app:layout_constraintTop_toTopOf="@+id/iv_goride"
+                app:layout_constraintStart_toStartOf="@+id/iv_goride"
+                app:layout_constraintEnd_toEndOf="@+id/iv_goride" />
+
+            <!-- 2. GoCar -->
+            <ImageView
+                android:id="@+id/iv_gocar"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:contentDescription="@string/go_car"
+                android:src="@drawable/go_car"
+                app:layout_constraintTop_toTopOf="@+id/iv_goride"
+                app:layout_constraintStart_toEndOf="@+id/iv_goride"
+                app:layout_constraintEnd_toStartOf="@+id/iv_gofood" />
+
+            <TextView
+                android:id="@+id/badge_gocar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@color/black"
+                android:paddingHorizontal="6dp"
+                android:paddingVertical="2dp"
+                android:text="@string/_30rb"
+                android:textColor="@color/white"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toTopOf="@+id/iv_gocar"
+                app:layout_constraintTop_toTopOf="@+id/iv_gocar"
+                app:layout_constraintStart_toStartOf="@+id/iv_gocar"
+                app:layout_constraintEnd_toEndOf="@+id/iv_gocar" />
+
+            <!-- 3. GoFood -->
+            <ImageView
+                android:id="@+id/iv_gofood"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:contentDescription="@string/go_food"
+                android:src="@drawable/go_food"
+                app:layout_constraintTop_toTopOf="@+id/iv_goride"
+                app:layout_constraintStart_toEndOf="@+id/iv_gocar"
+                app:layout_constraintEnd_toStartOf="@+id/iv_gosend" />
+
+            <TextView
+                android:id="@+id/badge_gofood"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@color/black"
+                android:paddingHorizontal="6dp"
+                android:paddingVertical="2dp"
+                android:text="@string/_70"
+                android:textColor="@color/white"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toTopOf="@+id/iv_gofood"
+                app:layout_constraintTop_toTopOf="@+id/iv_gofood"
+                app:layout_constraintStart_toStartOf="@+id/iv_gofood"
+                app:layout_constraintEnd_toEndOf="@+id/iv_gofood" />
+
+            <!-- 4. GoSend -->
+            <ImageView
+                android:id="@+id/iv_gosend"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:contentDescription="@string/go_send"
+                android:src="@drawable/go_send"
+                app:layout_constraintTop_toTopOf="@+id/iv_goride"
+                app:layout_constraintStart_toEndOf="@+id/iv_gofood"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <TextView
+                android:id="@+id/badge_gosend"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@color/black"
+                android:paddingHorizontal="6dp"
+                android:paddingVertical="2dp"
+                android:text="@string/_5rb"
+                android:textColor="@color/white"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toTopOf="@+id/iv_gosend"
+                app:layout_constraintTop_toTopOf="@+id/iv_gosend"
+                app:layout_constraintStart_toStartOf="@+id/iv_gosend"
+                app:layout_constraintEnd_toEndOf="@+id/iv_gosend" />
+
+            <!-- 5. GoMart -->
+
+            <ImageView
+                android:id="@+id/iv_gomart"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:layout_marginTop="16dp"
+                android:contentDescription="@string/go_mart"
+                android:src="@drawable/go_mart"
+                app:layout_constraintEnd_toStartOf="@+id/iv_gopay_pinjam"
+                app:layout_constraintHorizontal_chainStyle="spread"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/iv_goride" />
+
+            <TextView
+                android:id="@+id/badge_gomart"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@color/black"
+                android:paddingHorizontal="6dp"
+                android:paddingVertical="2dp"
+                android:text="@string/_30mins"
+                android:textColor="@color/white"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toTopOf="@+id/iv_gomart"
+                app:layout_constraintTop_toTopOf="@+id/iv_gomart"
+                app:layout_constraintStart_toStartOf="@+id/iv_gomart"
+                app:layout_constraintEnd_toEndOf="@+id/iv_gomart" />
+
+            <!-- 6. GoPay Pinjam -->
+            <ImageView
+                android:id="@+id/iv_gopay_pinjam"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:contentDescription="@string/gopay_pinjam"
+                android:src="@drawable/go_pay_pinjam"
+                app:layout_constraintTop_toTopOf="@+id/iv_gomart"
+                app:layout_constraintStart_toEndOf="@+id/iv_gomart"
+                app:layout_constraintEnd_toStartOf="@+id/iv_group_order" />
+
+            <TextView
+                android:id="@+id/badge_gopay_pinjam"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@color/black"
+                android:paddingHorizontal="6dp"
+                android:paddingVertical="2dp"
+                android:text="@string/_35juta"
+                android:textColor="@color/white"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toTopOf="@+id/iv_gopay_pinjam"
+                app:layout_constraintTop_toTopOf="@+id/iv_gopay_pinjam"
+                app:layout_constraintStart_toStartOf="@+id/iv_gopay_pinjam"
+                app:layout_constraintEnd_toEndOf="@+id/iv_gopay_pinjam" />
+
+            <!-- 7. Group Order -->
+            <ImageView
+                android:id="@+id/iv_group_order"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:contentDescription="@string/group_order"
+                android:src="@drawable/group_order"
+                app:layout_constraintTop_toTopOf="@+id/iv_gomart"
+                app:layout_constraintStart_toEndOf="@+id/iv_gopay_pinjam"
+                app:layout_constraintEnd_toStartOf="@+id/iv_lainnya" />
+
+            <TextView
+                android:id="@+id/badge_group_order"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@color/black"
+                android:paddingHorizontal="6dp"
+                android:paddingVertical="2dp"
+                android:text="@string/baru"
+                android:textColor="@color/white"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toTopOf="@+id/iv_group_order"
+                app:layout_constraintTop_toTopOf="@+id/iv_group_order"
+                app:layout_constraintStart_toStartOf="@+id/iv_group_order"
+                app:layout_constraintEnd_toEndOf="@+id/iv_group_order" />
+
+            <!-- 8. Lainnya -->
+            <ImageView
+                android:id="@+id/iv_lainnya"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:contentDescription="@string/menu_lainnya"
+                android:src="@drawable/menu_lainnya"
+                app:layout_constraintTop_toTopOf="@+id/iv_gomart"
+                app:layout_constraintStart_toEndOf="@+id/iv_group_order"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <!-- BANNER PLUS -->
+            <ImageView
+                android:id="@+id/iv_banner_plus"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:layout_marginHorizontal="16dp"
+                android:contentDescription="@string/banner"
+                android:adjustViewBounds="true"
+                android:src="@drawable/banner"
+                app:layout_constraintTop_toBottomOf="@+id/iv_gomart"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <!-- PROMO WAJIB DICEK (Teks Kiri) -->
+            <TextView
+                android:id="@+id/tv_promo_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="32dp"
+                android:text="@string/promo_yang_wajib_dicek"
+                android:textColor="@color/black"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                app:layout_constraintTop_toBottomOf="@+id/iv_banner_plus"
+                app:layout_constraintStart_toStartOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+    <!-- BOTTOM NAVIGATION -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        app:elevation="8dp"
+        app:labelVisibilityMode="labeled"
+        app:menu="@menu/bottom_nav_menu"
+        app:itemIconTint="@color/nav_item_color_state"
+        app:itemTextColor="@color/nav_item_color_state"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

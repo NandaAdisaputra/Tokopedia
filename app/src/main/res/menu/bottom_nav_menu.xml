@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_beranda"
+        android:icon="@drawable/ic_home"
+        android:title="@string/beranda"
+        android:enabled="true" />
+    <item
+        android:id="@+id/nav_promo"
+        android:icon="@drawable/ic_promo"
+        android:title="@string/promo"
+        android:enabled="true" />
+    <item
+        android:id="@+id/nav_aktivitas"
+        android:icon="@drawable/ic_activitas"
+        android:title="@string/aktivitas"
+        android:enabled="true" />
+    <item
+        android:id="@+id/nav_chat"
+        android:icon="@drawable/ic_chat"
+        android:title="@string/chat"
+        android:enabled="true" />
+</menu>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Warna saat tab dipilih/aktif (Hijau Gojek) -->
+    <item android:color="@color/gojek_green" android:state_checked="true" />
+
+    <!-- Warna default saat tab tidak dipilih (Abu-abu) -->
+    <item android:color="@color/gojek_grey" />
+</selector>
